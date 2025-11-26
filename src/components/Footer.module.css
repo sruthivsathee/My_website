@@ -1,0 +1,104 @@
+.footer {
+  width: 100%;
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px 0 20px 0;
+  position: relative;
+  border-top: 1px solid #333; /* fallback */
+  box-shadow: 0 -4px 15px rgba(71, 68, 68, 0.5);
+}
+
+/* ============================
+   GRADIENT BORDER AT TOP
+============================ */
+.gradientBorder {
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #840756, #ff4acb, #840756);
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: shine 4s infinite linear;
+}
+
+/* Optional gradient animation */
+@keyframes shine {
+  0% { filter: brightness(0.8); }
+  50% { filter: brightness(1.5); }
+  100% { filter: brightness(0.8); }
+}
+
+/* ============================
+   FLOATING SOCIAL ICONS
+============================ */
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 18px;
+  margin-left: 200px;
+}
+
+.socialIcons a {
+  color: white;
+  background: #111;
+  width: 45px;
+  height: 45px;
+  
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s ease;
+  box-shadow: 0 4px 15px rgba(71, 68, 68, 0.5);
+  border: 1px solid #333;
+}
+
+/* Hover Glow */
+.socialIcons a:hover {
+  color: #840756;
+  background: white;
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(132, 7, 86, 0.8);
+}
+
+/* ============================
+   BACK-TO-TOP BUTTON
+============================ */
+.backToTop {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  width: 50px;
+  height: 50px;
+  background: #840756;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 18px;
+  box-shadow: 0 4px 15px rgba(71, 68, 68, 0.5);
+  transition: 0.3s ease;
+  z-index: 2000;
+}
+
+.backToTop:hover {
+  background: white;
+  color: #840756;
+  transform: translateY(-6px);
+}
+
+/* COPYRIGHT */
+.footer p {
+    margin-left: 200px;
+  font-size: 16px;
+  color: #ccc;
+  margin-top: 10px;
+}

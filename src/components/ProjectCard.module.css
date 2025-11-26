@@ -1,0 +1,41 @@
+.card {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #840756;
+  box-shadow: 0 0 20px rgba(132, 7, 86, 0.4);
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #840756;
+  margin-bottom: 12px;
+}
+
+.desc {
+  color: #ccc;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* GitHub icon button */
+.icon {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.icon:hover {
+  color: #840756;
+}

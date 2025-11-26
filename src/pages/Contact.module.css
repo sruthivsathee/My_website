@@ -1,0 +1,169 @@
+.contactSection {
+  padding: 100px 60px;
+  margin-left: 30px;
+  background: black;
+  color: white;
+}
+
+/* Header */
+.header {
+  margin-left: 30px;
+  margin-bottom: 40px;
+}
+
+.small {
+  color: #840756;
+  font-size: 18px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* INFO GRID */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-left: 30px;
+  margin-bottom: 60px;
+}
+
+.infoCard {
+  background: #111;
+  border: 1px solid #333;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.infoCard:hover {
+  border-color: #840756;
+  transform: translateY(-6px);
+}
+
+.icon {
+  color: #840756;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.infoCard h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.infoCard p,
+.infoCard a {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+/* MESSAGE HEADER */
+.messageHeader {
+  margin-left: 30px;
+  margin-bottom: 40px;
+}
+
+.messageHeader h2 {
+  font-size: 28px;
+  color: #840756;
+}
+
+.messageHeader p {
+  color: #ccc;
+  margin-top: 5px;
+}
+
+/* FORM */
+.form {
+  width: 70%;
+  margin-left: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroupFull {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #ddd;
+}
+
+input,
+textarea {
+  background: #111;
+  border: 1px solid #333;
+  padding: 12px;
+  font-size: 16px;
+  color: white;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #840756;
+}
+
+textarea {
+  height: 140px;
+  resize: none;
+}
+
+/* BUTTON */
+.submitBtn {
+  grid-column: span 2;
+  background: #840756;
+  padding: 14px 30px;
+  font-size: 18px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  background: white;
+  color: #840756;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+
+  .form {
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .submitBtn {
+    grid-column: span 1;
+  }
+
+  .header,
+  .messageHeader {
+    margin-left: 0;
+    text-align: center;
+  }
+}

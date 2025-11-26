@@ -1,0 +1,77 @@
+.skillsSection {
+  padding: 100px 60px;
+  margin-left: 30px; /* sidebar spacing */
+  background: black;
+  color: white;
+}
+
+/* Header */
+.header {
+  margin-left: 30px;
+  margin-bottom: 50px;
+}
+
+.small {
+  color: #840756;
+  font-size: 18px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-left: 30px;
+}
+
+/* Skill Card */
+.card {
+  background: #111;
+  border: 1px solid #333;
+  padding: 30px 20px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  border-color: #840756;
+  transform: translateY(-6px);
+}
+
+/* Icon style */
+.icon {
+  width: 40px;
+  height: 40px;
+  color: #840756;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+
+  .header {
+    margin-left: 0;
+    text-align: center;
+  }
+}

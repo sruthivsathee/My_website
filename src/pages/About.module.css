@@ -1,0 +1,209 @@
+.aboutSection {
+  padding: 100px 60px;
+  margin-left: 30px; /* Space for left navbar */
+  background: black;
+  color: white;
+}
+
+/* ============================
+   HEADER (must stay aligned)
+============================ */
+.header {
+  margin-left: 30px; /* SAME as textBox for perfect alignment */
+  margin-bottom: 40px;
+}
+
+.small {
+  color: #840756;
+  font-size: 18px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* ============================
+   MAIN ROW: PHOTO + TEXTBOX
+============================ */
+.container {
+  display: flex;
+  align-items: flex-start; /* Keep photo + text aligned at the top */
+  gap: 60px;
+  margin-left: 0;  /* Do NOT shift container */
+  margin-bottom: 70px;
+}
+
+/* ============================
+   ORIGINAL PHOTO (NO CROP)
+============================ */
+.photoBox {
+  margin-left: 30px; 
+  box-shadow: 0 0 25px rgba(132, 7, 86, 0.6);
+  border-radius: 12px;
+  overflow: hidden;
+  width: auto;          /* let content size define width */
+  height: auto;         /* natural height */
+  max-width: 300px;     /* controls width but keeps shape */
+}
+
+.photo {
+  display: block;
+  width: 100%;          /* fills container width */
+  height: auto;         /* maintains natural aspect ratio */
+  object-fit: cover;    /* no stretching */
+}
+
+/* ============================
+   TEXT BOX (aligned with header)
+============================ */
+.textBox {
+  max-width: 600px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: bold;
+  color: #840756;
+}
+
+.sub {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.description {
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #ddd;
+}
+
+.cvButton {
+  background: #840756;
+  padding: 12px 30px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.cvButton:hover {
+  background: white;
+  color: #840756;
+}
+
+/* ============================
+   GRID SECTION (Experience/Clients/Quote)
+============================ */
+.gridArea {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+  margin-left: 30px; /* align with others */
+}
+
+.gridItem {
+  background: #111;
+  border: 1px solid #333;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.gridItem:hover {
+  border-color: #840756;
+  transform: translateY(-6px);
+}
+
+.gridNumber {
+  font-size: 40px;
+  font-weight: bold;
+  color: #840756;
+}
+
+.gridLabel {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.gridText {
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* Quote Section */
+.quote {
+  font-style: italic;
+  color: #bbb;
+  font-size: 18px;
+}
+
+/* ============================
+   PERSONAL INFORMATION
+============================ */
+.personalBox {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  background: #111;
+  width: 548px;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  margin-left: 30px;
+}
+
+.personalBox:hover {
+  border-color: #840756;
+  transform: translateX(-6px);
+}
+
+.icon {
+  color: #840756;
+  flex-shrink: 0;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  color: #ddd;
+}
+
+
+/* ============================
+   RESPONSIVE FOR MOBILE
+============================ */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .photoBox {
+    margin-left: 0;
+  }
+
+  .gridArea {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+
+  .personalBox {
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .header {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .textBox {
+    text-align: center;
+  }
+}

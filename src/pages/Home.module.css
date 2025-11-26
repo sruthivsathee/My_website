@@ -1,0 +1,8 @@
+.home {
+  height: 100vh;          /* Full screen height */
+  background: black;
+  color: white;
+  margin-left: 60px;
+  align-items: center;
+  padding: 100px 60px;
+}

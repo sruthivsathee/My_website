@@ -1,0 +1,43 @@
+.projectsSection {
+  padding: 100px 60px;
+  margin-left: 30px; /* sidebar space */
+  background: black;
+  color: white;
+}
+
+/* Header */
+.header {
+  margin-left: 30px;
+  margin-bottom: 50px;
+}
+
+.small {
+  color: #840756;
+  font-size: 18px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Projects Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-left: 30px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    margin-left: 0;
+  }
+  
+  .header {
+    margin-left: 0;
+    text-align: center;
+  }
+}
